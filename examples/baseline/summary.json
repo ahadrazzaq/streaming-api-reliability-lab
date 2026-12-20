@@ -1,0 +1,29 @@
+{
+  "capacity": 2,
+  "socket_timeout_s": 0.4,
+  "faults_enabled": false,
+  "source": "Windows CMD output",
+  "levels": [
+    {
+      "concurrency": 1,
+      "completion_rate_pct": 100.0,
+      "completed_first_event": {
+        "p95_ms": 43.36
+      }
+    },
+    {
+      "concurrency": 4,
+      "completion_rate_pct": 100.0,
+      "completed_first_event": {
+        "p95_ms": 74.48
+      }
+    },
+    {
+      "concurrency": 8,
+      "completion_rate_pct": 100.0,
+      "completed_first_event": {
+        "p95_ms": 167.83
+      }
+    }
+  ]
+}

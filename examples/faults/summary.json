@@ -1,0 +1,73 @@
+{
+  "capacity": 2,
+  "socket_timeout_s": 0.4,
+  "faults_enabled": true,
+  "levels": [
+    {
+      "concurrency": 1,
+      "requests": 40,
+      "outcomes": {
+        "complete": 32,
+        "timeout": 4,
+        "incomplete": 4,
+        "http_error": 0,
+        "invalid_event": 0,
+        "transport_error": 0
+      },
+      "completion_rate_pct": 80.0,
+      "completed_per_second": 8.71,
+      "completed_first_event": {
+        "p50_ms": 28.09,
+        "p95_ms": 42.72
+      },
+      "completed_total": {
+        "p50_ms": 49.44,
+        "p95_ms": 64.05
+      }
+    },
+    {
+      "concurrency": 4,
+      "requests": 40,
+      "outcomes": {
+        "complete": 32,
+        "timeout": 4,
+        "incomplete": 4,
+        "http_error": 0,
+        "invalid_event": 0,
+        "transport_error": 0
+      },
+      "completion_rate_pct": 80.0,
+      "completed_per_second": 15.89,
+      "completed_first_event": {
+        "p50_ms": 119.38,
+        "p95_ms": 325.7
+      },
+      "completed_total": {
+        "p50_ms": 140.76,
+        "p95_ms": 346.94
+      }
+    },
+    {
+      "concurrency": 8,
+      "requests": 40,
+      "outcomes": {
+        "complete": 21,
+        "timeout": 17,
+        "incomplete": 2,
+        "http_error": 0,
+        "invalid_event": 0,
+        "transport_error": 0
+      },
+      "completion_rate_pct": 52.5,
+      "completed_per_second": 11.92,
+      "completed_first_event": {
+        "p50_ms": 213.85,
+        "p95_ms": 369.98
+      },
+      "completed_total": {
+        "p50_ms": 235.25,
+        "p95_ms": 391.35
+      }
+    }
+  ]
+}
